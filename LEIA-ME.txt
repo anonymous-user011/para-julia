@@ -1,0 +1,17 @@
+SITE-AMOR — ARQUIVOS INICIAIS
+
+1. Extraia a pasta site-amor.
+2. Abra index.html no navegador para visualizar.
+3. Coloque suas fotografias em assets/fotos.
+4. Use estes nomes para as imagens iniciais:
+   - foto1.jpg
+   - foto2.jpg
+   - foto3.jpg
+   - nossa-foto.jpg
+5. Se tiver mais ou menos fotos, podemos ajustar a galeria depois.
+6. Para editar textos, abra index.html e procure os trechos que deseja alterar.
+
+IMPORTANTE:
+- As imagens devem estar no formato JPG e com os nomes exatamente iguais aos acima.
+- O site usa fontes do Google Fonts; sem internet, serão usadas fontes alternativas.
+- Este é o primeiro esqueleto do projeto. Ainda vamos personalizar a carta, as mensagens e os detalhes com a história de vocês.

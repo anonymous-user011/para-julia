@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#260812">
+  <title>Para você ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"><span></span></div>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <canvas id="sparkles" aria-hidden="true"></canvas>
+
+  <main>
+    <section class="screen active" id="welcome">
+      <span class="eyebrow">um cantinho feito especialmente para você</span>
+      <div class="heart-mark">♥</div>
+      <h1>Entre, meu <em>amor.</em></h1>
+      <p class="lead">Preparei algo com muito carinho. Cada detalhe tem um pedacinho do que sinto por você.</p>
+      <button class="primary-btn" data-go="letter">Abra, minha princesa <span>♥</span></button>
+      <span class="hint">feito com amor, só para você</span>
+    </section>
+
+    <section class="screen" id="letter">
+      <span class="eyebrow">um pedacinho do meu coração</span>
+      <h2>Uma carta para <em>você</em></h2>
+      <article class="letter-card">
+        <div class="letter-top">♡ &nbsp; com todo o meu carinho</div>
+        <p>Meu amor,</p>
+        <p>Às vezes é difícil encontrar palavras que consigam explicar tudo o que sinto por você. Mesmo assim, quis criar este pequeno espaço para tentar mostrar o mínimo do quanto você é especial para mim.</p>
+        <p>Quero que fique bem claro o quanto eu te amo,o quanto eu amo nossos momentos juntos, mesmo que sejam eles simples. Ter você na minha vida é algo que valorizo muito, e espero conseguir demonstrar isso não apenas com palavras, mas também nas pequenas atitudes de cada dia.</p>
+        <p>Você foi a resposta mais linda das minhas oraçoes, você foi a luz que me trouxe paz, e por isso sou grato a Deus ate hoje por colocar essa pessoa tão especial em minha vida. ♥</p>
+        <p>Quero continuar ao seu lado, criando lembranças, conhecendo cada vez mais o seu mundo e encontrando novos motivos para sorrir com você.</p>
+        <p>A distância pode até nos manter separados fisicamente, mas jamais será capaz de diminuir o amor que sinto por você Porque, independentemente de quantos quilômetros existam entre nós, meu coração sempre encontrará o caminho até o seu. ❤️</p>
+        <p>Eu te amo minha princesa ❤️ </p>
+        <p class="signature">De: Jhonatan, <br><em>Para: amor da minha vida(Julia). ♥</em></p>
+      </article>
+      <button class="primary-btn" data-go="gallery">Continuar <span>→</span></button>
+    </section>
+
+    <section class="screen" id="gallery">
+      <span class="eyebrow">um olhar cheio de carinho</span>
+      <h2>A pessoa que faz tudo <em>mais bonito</em></h2>
+      <p class="lead">Cada fotografia guarda um detalhe seu que eu gosto de admirar.</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <img src="assets/fotos/foto1.jpg" alt="Fotografia dela" onerror="this.closest('figure').classList.add('photo-placeholder')">
+          <figcaption>Sua beleza me encanta. ♥</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="assets/fotos/foto2.jpg" alt="Fotografia dela" onerror="this.closest('figure').classList.add('photo-placeholder')">
+          <figcaption>Eu passaria horas te admirando.</figcaption>
+        </figure>
+      </div>
+      <p class="small-note">Você pode trocar essas fotos pelas suas na pasta <strong>assets/fotos</strong>.</p>
+      <button class="primary-btn" data-go="memories">Tem mais uma surpresa <span>♥</span></button>
+    </section>
+
+    <section class="screen" id="memories">
+      <span class="eyebrow">algumas coisas que quero guardar</span>
+      <h2>Pequenos motivos, <em>um amor enorme</em></h2>
+      <p class="lead">Toque nos cartões. Cada um guarda uma mensagem.</p>
+      <div class="memory-grid">
+        <button class="memory-card" data-message="Seu sorriso tem um jeito especial de melhorar qualquer dia.">Seu sorriso <span>✧</span></button>
+        <button class="memory-card" data-message="Eu amo conhecer seus detalhes, até aqueles que você talvez nem perceba.">Seu jeitinho <span>♡</span></button>
+        <button class="memory-card" data-message="Até os momentos simples ficam especiais quando estou com você.">Nossos momentos <span>✦</span></button>
+      </div>
+      <div class="message-reveal" id="messageReveal" aria-live="polite">Escolha um cartão para revelar uma mensagem. ♡</div>
+      <button class="primary-btn" data-go="us">Nossa foto especial <span>→</span></button>
+    </section>
+
+    <section class="screen" id="us">
+      <span class="eyebrow">uma lembrança só nossa</span>
+      <h2>Eu escolheria viver esse momento <em>outra vez</em></h2>
+      <figure class="together-photo">
+        <img src="assets/fotos/nossa-foto.jpg" alt="Uma fotografia de vocês dois" onerror="this.closest('figure').classList.add('photo-placeholder')">
+        <figcaption>Uma foto, tantas lembranças. ♥</figcaption>
+      </figure>
+      <p class="lead">Que essa seja apenas uma das muitas lembranças bonitas que ainda vamos construir.</p>
+      <button class="primary-btn" data-go="final">Uma última coisinha <span>♥</span></button>
+    </section>
+
+    <section class="screen" id="final">
+      <span class="eyebrow">e se você ainda tinha alguma dúvida...</span>
+      <div class="heart-mark final-heart">♥</div>
+      <h2>Eu te amo mais que <em>TUDO.</em></h2>
+      <p class="lead">Obrigado por existir, por ser meu mundo, e por ser quem coloriu ele quando eu nao tinha esperança nem em mim mesmo. fiz esse site, mesmo que seja algo completamente bobo, mas eu quis demonstrar o minimo do quanto eu te amo e do quanto voce é, e será especial na minha vida.</p>
+      <p class="final-line">Eu amo você mais do que eu mesmo. ❤️</p>
+      <button class="text-btn" id="restart">Quero viver tudo de novo ↺</button>
+    </section>
+  </main>
+
+  <audio id="backgroundMusic" preload="auto" src="assets/audio/outra-vida.mp3"></audio>
+
+  <button class="music-control" id="musicToggle" type="button" aria-label="Pausar música" aria-pressed="false" hidden>
+    <span class="music-control-icon" aria-hidden="true">Ⅱ</span>
+    <span class="music-control-label">Música</span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
